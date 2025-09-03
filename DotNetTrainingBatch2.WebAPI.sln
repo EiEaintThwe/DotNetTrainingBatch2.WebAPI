@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetTrainingBatch2.WebAPI", "DotNetTrainingBatch2.WebAPI\DotNetTrainingBatch2.WebAPI.csproj", "{3B7A620C-7C2B-4CCA-90DE-08B4173ED614}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetTrainingBatch2.WebAPI.Database", "DotNetTrainingBatch2.WebAPI.Database\DotNetTrainingBatch2.WebAPI.Database.csproj", "{AF00B38A-C2F8-4226-9BD3-5032DEDAF4F4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3B7A620C-7C2B-4CCA-90DE-08B4173ED614}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B7A620C-7C2B-4CCA-90DE-08B4173ED614}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B7A620C-7C2B-4CCA-90DE-08B4173ED614}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B7A620C-7C2B-4CCA-90DE-08B4173ED614}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF00B38A-C2F8-4226-9BD3-5032DEDAF4F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF00B38A-C2F8-4226-9BD3-5032DEDAF4F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF00B38A-C2F8-4226-9BD3-5032DEDAF4F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF00B38A-C2F8-4226-9BD3-5032DEDAF4F4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D8ABEF68-EE7D-40FC-A26E-65F43FFC8BA1}
+	EndGlobalSection
+EndGlobal

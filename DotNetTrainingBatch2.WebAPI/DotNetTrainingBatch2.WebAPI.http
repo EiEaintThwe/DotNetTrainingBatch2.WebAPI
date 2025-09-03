@@ -1,0 +1,6 @@
+@DotNetTrainingBatch2.WebAPI_HostAddress = http://localhost:5201
+
+GET {{DotNetTrainingBatch2.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
